@@ -1,0 +1,510 @@
+{
+  "welcome.title": {
+    "en": "WELCOME!",
+    "es": "¡BIENVENIDO!"
+  },
+  "welcome.text": {
+    "en": "Select your dice and tap \"Roll\".",
+    "es": "Elige tus dados y toca \"Tirar\"."
+  },
+  "rtp.title": {
+    "en": "🎲 Roll Type",
+    "es": "🎲 Tipo de tirada"
+  },
+  "rtp.normal": {
+    "en": "Normal",
+    "es": "Normal"
+  },
+  "rtp.advantage": {
+    "en": "Advan.",
+    "es": "Ventaja"
+  },
+  "rtp.disadvantage": {
+    "en": "Disadv.",
+    "es": "Desv."
+  },
+  "main.advantage": {
+    "en": "Advantage",
+    "es": "Ventaja"
+  },
+  "main.disadvantage": {
+    "en": "Disadvantage",
+    "es": "Desventaja"
+  },
+  "main.mod": {
+    "en": "Mod.",
+    "es": "Mod."
+  },
+  "main.clear": {
+    "en": "Clear",
+    "es": "Limpiar"
+  },
+  "main.roll": {
+    "en": "Roll",
+    "es": "Tirar"
+  },
+  "title.color": {
+    "en": "Dice Color",
+    "es": "Color de dados"
+  },
+  "title.sheet": {
+    "en": "Character Sheet",
+    "es": "Hoja de personaje"
+  },
+  "title.saved": {
+    "en": "Saved Rolls",
+    "es": "Tiradas guardadas"
+  },
+  "title.history": {
+    "en": "History",
+    "es": "Historial"
+  },
+  "title.physics": {
+    "en": "Physics",
+    "es": "Física"
+  },
+  "title.info": {
+    "en": "Information",
+    "es": "Información"
+  },
+  "modal.color": {
+    "en": "🎨 Dice Color",
+    "es": "🎨 Color de dados"
+  },
+  "color.custom": {
+    "en": "Custom Color",
+    "es": "Color personalizado"
+  },
+  "modal.physics": {
+    "en": "⚙️ Physics",
+    "es": "⚙️ Física"
+  },
+  "phys.size": {
+    "en": "📏 Size",
+    "es": "📏 Tamaño"
+  },
+  "phys.gravity": {
+    "en": "🌑 Gravity",
+    "es": "🌑 Gravedad"
+  },
+  "phys.friction": {
+    "en": "🥌 Friction",
+    "es": "🥌 Fricción"
+  },
+  "phys.bounce": {
+    "en": "🏀 Bounce",
+    "es": "🏀 Rebote"
+  },
+  "phys.light": {
+    "en": "💡 Light",
+    "es": "💡 Luz"
+  },
+  "phys.shadow": {
+    "en": "🔲 Shadow",
+    "es": "🔲 Sombra"
+  },
+  "opt.small": {
+    "en": "Small",
+    "es": "Pequeño"
+  },
+  "opt.medium": {
+    "en": "Medium",
+    "es": "Mediano"
+  },
+  "opt.large": {
+    "en": "Large",
+    "es": "Grande"
+  },
+  "opt.zero": {
+    "en": "Zero",
+    "es": "Nula"
+  },
+  "opt.soft": {
+    "en": "Soft",
+    "es": "Suave"
+  },
+  "opt.normal": {
+    "en": "Normal",
+    "es": "Normal"
+  },
+  "opt.off": {
+    "en": "Off",
+    "es": "No"
+  },
+  "opt.on": {
+    "en": "On",
+    "es": "Sí"
+  },
+  "opt.high": {
+    "en": "High",
+    "es": "Alto"
+  },
+  "opt.dim": {
+    "en": "Dim",
+    "es": "Tenue"
+  },
+  "opt.bright": {
+    "en": "Bright",
+    "es": "Brillante"
+  },
+  "opt.intense": {
+    "en": "Intense",
+    "es": "Intensa"
+  },
+  "modal.sheet": {
+    "en": "👤 Character Sheet",
+    "es": "👤 Hoja de personaje"
+  },
+  "sheet.export": {
+    "en": "Export data",
+    "es": "Exportar datos"
+  },
+  "sheet.import": {
+    "en": "Import data",
+    "es": "Importar datos"
+  },
+  "sheet.name": {
+    "en": "Name",
+    "es": "Nombre"
+  },
+  "sheet.namePlaceholder": {
+    "en": "Character name",
+    "es": "Nombre del personaje"
+  },
+  "sheet.level": {
+    "en": "Level",
+    "es": "Nivel"
+  },
+  "sheet.hp": {
+    "en": "HP",
+    "es": "PG"
+  },
+  "sheet.ac": {
+    "en": "AC",
+    "es": "CA"
+  },
+  "sheet.initiative": {
+    "en": "Initiative",
+    "es": "Iniciativa"
+  },
+  "speed.Speed": {
+    "en": "Speed",
+    "es": "Velocidad"
+  },
+  "speed.Fly": {
+    "en": "Fly",
+    "es": "Volar"
+  },
+  "speed.Climb": {
+    "en": "Climb",
+    "es": "Trepar"
+  },
+  "speed.Swim": {
+    "en": "Swim",
+    "es": "Nadar"
+  },
+  "speed.Burrow": {
+    "en": "Burrow",
+    "es": "Excavar"
+  },
+  "sheet.passive": {
+    "en": "Passive P.",
+    "es": "Perc. Pasiva"
+  },
+  "sheet.profBonus": {
+    "en": "Prof. Bonus",
+    "es": "Bono Comp."
+  },
+  "sheet.hitDice": {
+    "en": "Hit Dice",
+    "es": "Dado PG"
+  },
+  "sheet.abilities": {
+    "en": "Abilities",
+    "es": "Características"
+  },
+  "sheet.saves": {
+    "en": "Saving Throws",
+    "es": "Tiradas de salvación"
+  },
+  "sheet.skills": {
+    "en": "Skills",
+    "es": "Habilidades"
+  },
+  "sheet.proficient": {
+    "en": "Proficient",
+    "es": "Competente"
+  },
+  "abil.STR": {
+    "en": "STR",
+    "es": "FUE"
+  },
+  "abil.DEX": {
+    "en": "DEX",
+    "es": "DES"
+  },
+  "abil.CON": {
+    "en": "CON",
+    "es": "CON"
+  },
+  "abil.INT": {
+    "en": "INT",
+    "es": "INT"
+  },
+  "abil.WIS": {
+    "en": "WIS",
+    "es": "SAB"
+  },
+  "abil.CHA": {
+    "en": "CHA",
+    "es": "CAR"
+  },
+  "skill.athletics": {
+    "en": "Athletics",
+    "es": "Atletismo"
+  },
+  "skill.acrobatics": {
+    "en": "Acrobatics",
+    "es": "Acrobacias"
+  },
+  "skill.sleight": {
+    "en": "Sleight of Hand",
+    "es": "Juego de Manos"
+  },
+  "skill.stealth": {
+    "en": "Stealth",
+    "es": "Sigilo"
+  },
+  "skill.arcana": {
+    "en": "Arcana",
+    "es": "Arcanos"
+  },
+  "skill.history": {
+    "en": "History",
+    "es": "Historia"
+  },
+  "skill.investigation": {
+    "en": "Investigation",
+    "es": "Investigación"
+  },
+  "skill.nature": {
+    "en": "Nature",
+    "es": "Naturaleza"
+  },
+  "skill.religion": {
+    "en": "Religion",
+    "es": "Religión"
+  },
+  "skill.animal": {
+    "en": "Animal Handling",
+    "es": "T. con Animales"
+  },
+  "skill.insight": {
+    "en": "Insight",
+    "es": "Perspicacia"
+  },
+  "skill.medicine": {
+    "en": "Medicine",
+    "es": "Medicina"
+  },
+  "skill.perception": {
+    "en": "Perception",
+    "es": "Percepción"
+  },
+  "skill.survival": {
+    "en": "Survival",
+    "es": "Supervivencia"
+  },
+  "skill.deception": {
+    "en": "Deception",
+    "es": "Engaño"
+  },
+  "skill.intimidation": {
+    "en": "Intimidation",
+    "es": "Intimidación"
+  },
+  "skill.performance": {
+    "en": "Performance",
+    "es": "Interpretación"
+  },
+  "skill.persuasion": {
+    "en": "Persuasion",
+    "es": "Persuasión"
+  },
+  "prof.proficientMark": {
+    "en": "P",
+    "es": "C"
+  },
+  "prof.expertiseMark": {
+    "en": "E",
+    "es": "E"
+  },
+  "spell.title": {
+    "en": "Spell Slots",
+    "es": "Espacios de conjuro"
+  },
+  "spell.editing": {
+    "en": "Set your default spell slots",
+    "es": "Define tus espacios de conjuro"
+  },
+  "spell.lv1": {
+    "en": "1st",
+    "es": "Nv.1"
+  },
+  "spell.lv2": {
+    "en": "2nd",
+    "es": "Nv.2"
+  },
+  "spell.lv3": {
+    "en": "3rd",
+    "es": "Nv.3"
+  },
+  "spell.lv4": {
+    "en": "4th",
+    "es": "Nv.4"
+  },
+  "spell.lv5": {
+    "en": "5th",
+    "es": "Nv.5"
+  },
+  "spell.lv6": {
+    "en": "6th",
+    "es": "Nv.6"
+  },
+  "spell.lv7": {
+    "en": "7th",
+    "es": "Nv.7"
+  },
+  "spell.lv8": {
+    "en": "8th",
+    "es": "Nv.8"
+  },
+  "spell.lv9": {
+    "en": "9th",
+    "es": "Nv.9"
+  },
+  "spell.set": {
+    "en": "Set",
+    "es": "Fijar"
+  },
+  "spell.save": {
+    "en": "Save",
+    "es": "Guardar"
+  },
+  "spell.reset": {
+    "en": "Reset",
+    "es": "Reiniciar"
+  },
+  "modal.custom": {
+    "en": "🎲 Custom Rolls",
+    "es": "🎲 Tiradas personalizadas"
+  },
+  "cr.namePlaceholder": {
+    "en": "Roll name…",
+    "es": "Nombre de la tirada…"
+  },
+  "cr.modifier": {
+    "en": "Modifier",
+    "es": "Modificador"
+  },
+  "cr.add": {
+    "en": "+ Add Roll",
+    "es": "+ Añadir tirada"
+  },
+  "cr.empty": {
+    "en": "No custom rolls yet.",
+    "es": "Aún no hay tiradas personalizadas."
+  },
+  "modal.info": {
+    "en": "ℹ️ Information",
+    "es": "ℹ️ Información"
+  },
+  "info.loading": {
+    "en": "Loading…",
+    "es": "Cargando…"
+  },
+  "info.error": {
+    "en": "Could not load the information.",
+    "es": "No se pudo cargar la información."
+  },
+  "modal.history": {
+    "en": "📋 Roll History",
+    "es": "📋 Historial"
+  },
+  "hist.clear": {
+    "en": "Clear",
+    "es": "Borrar"
+  },
+  "hist.empty": {
+    "en": "No rolls yet.",
+    "es": "Aún no hay tiradas."
+  },
+  "hp.adjust": {
+    "en": "Adjust HP",
+    "es": "Ajustar PG"
+  },
+  "hp.damage": {
+    "en": "Damage",
+    "es": "Dañar"
+  },
+  "hp.heal": {
+    "en": "Heal",
+    "es": "Curar"
+  },
+  "result.total": {
+    "en": "Total",
+    "es": "Total"
+  },
+  "result.advantage": {
+    "en": "Advantage",
+    "es": "Ventaja"
+  },
+  "result.disadvantage": {
+    "en": "Disadvantage",
+    "es": "Desventaja"
+  },
+  "result.advShort": {
+    "en": "Adv",
+    "es": "Vent"
+  },
+  "result.disShort": {
+    "en": "Dis",
+    "es": "Desv"
+  },
+  "result.percentile": {
+    "en": "Percentile",
+    "es": "Percentil"
+  },
+  "result.hitDice": {
+    "en": "Hit Dice",
+    "es": "Dado PG"
+  },
+  "result.mod": {
+    "en": "Mod",
+    "es": "Mod"
+  },
+  "roll.check": {
+    "en": "{skill} check",
+    "es": "Prueba de {skill}"
+  },
+  "roll.save": {
+    "en": "Saving Throw ({ability})",
+    "es": "Salvación ({ability})"
+  },
+  "nat.1": {
+    "en": "Nat. 1",
+    "es": "Nat. 1"
+  },
+  "nat.20": {
+    "en": "Nat. 20",
+    "es": "Nat. 20"
+  },
+  "error.noData": {
+    "en": "Invalid file: no valid data found.",
+    "es": "Archivo no válido: no se encontraron datos."
+  },
+  "error.import": {
+    "en": "Could not import file: invalid format.",
+    "es": "No se pudo importar el archivo: formato no válido."
+  }
+}
