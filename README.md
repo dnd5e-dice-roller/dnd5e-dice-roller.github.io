@@ -1,4 +1,4 @@
-# 🎲 D&D 5e Dice Roller ![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg) ![version](https://img.shields.io/badge/version-2.1.5-blue)
+# 🎲 D&D 5e Dice Roller ![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A physics-based 3D dice roller built for **Dungeons & Dragons 5e**, running entirely in the browser with no backend required. Designed for mobile-first use, with a warm tabletop aesthetic and a full D&D character sheet integration.
 
@@ -11,15 +11,14 @@ A physics-based 3D dice roller built for **Dungeons & Dragons 5e**, running enti
 - **d100 / Percentile** mode with automatic tens + units breakdown
 - **Numeric modifier** (positive or negative) added to any roll
 - **Advantage & Disadvantage** — rolls 2d20 and keeps the highest or lowest
-- **Roll Type Picker** — when rolling from the Character panel, choose Normal, Advantage, or Disadvantage on the fly
+- **Roll Type Picker** — when rolling from the Skills panel, choose Normal, Advantage, or Disadvantage on the fly
 - **Nat 1 / Nat 20** toast notification on single d20 rolls
 
-### Character Sheet 👤
+### Character Sheet (Skills Panel ⭐)
 - **6 Ability Scores** — STR, DEX, CON, INT, WIS, CHA — with modifier auto-calculation
 - **Proficiency Bonus** — Set your PB and it will added automatically to your savings throws and your skills proficiencies
 - **Saving Throws** — roll any save directly; mark proficiency per ability
 - **18 D&D 5e Skills** — grouped by ability, with one-tap rolls; toggle **Proficiency** or **Expertise** per skill (modifier auto-applied)
-- **Spell Slots** — Keep track of your spell slots used if your character uses spells
 
 ### Custom Rolls 🎲
 - Save named roll combinations (dice + modifier) for quick reuse
@@ -33,6 +32,8 @@ A physics-based 3D dice roller built for **Dungeons & Dragons 5e**, running enti
 ### Physics & Appearance
 - **Physics panel ⚙️** — tweak dice size (Small / Medium / Large), gravity, friction, bounce, light intensity, and shadows
 - **Color panel 🎨** — pick any custom color via color picker
+- Multiple custom 3D themes: plain custom colors and gemstones themes (amber, amethyst, aquamarine, diamond, emerald, onyx, ruby, sapphire)
+- Wood-texture tabletop background
 
 ### Persistence
 - All state (dice counts, modifier, ability scores, proficiencies, custom rolls, physics settings, dice color) is automatically saved to **localStorage** and restored on next visit
@@ -63,7 +64,7 @@ A physics-based 3D dice roller built for **Dungeons & Dragons 5e**, running enti
     └── ...             # Dice-box WASM & asset files
 ```
 
-> Custom 3D themes are loaded from `/themes` folder.
+> Custom 3D themes are loaded from jsDelivr CDN pointing to this repository's `/themes/` folder.
 
 ---
 

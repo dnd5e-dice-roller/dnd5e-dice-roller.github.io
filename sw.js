@@ -1,6 +1,6 @@
 // sw.js — D&D Dice Roller offline support
 // Sube la versión cada vez que cambies archivos del shell para forzar refresco.
-const CACHE_VERSION  = "v5";
+const CACHE_VERSION  = "v1";
 const PRECACHE_NAME  = `ddr-precache-${CACHE_VERSION}`;
 const RUNTIME_NAME    = `ddr-runtime-${CACHE_VERSION}`;
 
@@ -11,7 +11,6 @@ const PRECACHE_URLS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./info.html",
   // ASSETS
   "./assets/icon.png",
   "./assets/icon-192.png",
@@ -19,16 +18,16 @@ const PRECACHE_URLS = [
   "./assets/icon-512.png",
   "./assets/icon-maskable.png",
   "./assets/wood-bg.jpg",
-  "./assets/nat-text.json",
+  "./assets/langs.json",
+  "./assets/info_en.md",
+  "./assets/info_es.md",
   // ENGINE
   "./engine/assets/ammo/ammo.wasm.wasm",
   "./engine/dice-box.es.min.js",
   "./engine/world.offscreen.min.js",
   "./engine/world.onscreen.min.js",
   "./engine/Dice.min.js",
-  // THEMES: se cargan bajo demanda (runtime cache) y no forman parte de la
-  // carga inicial. Así se evita descargar de golpe todos los temas cuando
-  // solo se va a usar uno o dos.
+  // THEMES: se cargan bajo demanda (runtime cache) y no forman parte de la carga inicial. Así se evita descargar de golpe todos los temas cuando solo se va a usar uno o dos.
 ];
 
 async function notifyClients(message) {
@@ -119,9 +118,7 @@ async function networkFirstForNavigation(request) {
   }
 }
 
-// Contador de descargas runtime en curso (ej. texturas de un tema que aún
-// no estaba en cache). Se usa para avisar a la página cuándo mostrar/ocultar
-// el indicador de carga, incluso fuera de la precarga inicial.
+// Contador de descargas runtime en curso (ej. texturas de un tema que aún no estaba en cache). Se usa para avisar a la página cuándo mostrar/ocultar el indicador de carga, incluso fuera de la precarga inicial.
 let activeRuntimeFetches = 0;
 
 async function cacheFirstWithRuntimeCache(request) {

@@ -89,7 +89,7 @@
         margin: 0;
         padding: 0;
         box-sizing: border-box;
-        font-family: Georgia;
+        font-family: Georgia, serif;
       }
 
       html,
@@ -306,7 +306,7 @@
         font-size: 15px;
         font-weight: 700;
         touch-action: manipulation;
-        font-family: Georgia;
+        font-family: Georgia, serif;
       }
 
       #rtp-normal {
@@ -526,7 +526,7 @@
         border-radius: 20px 20px 0 0;
         width: 100%;
         max-width: 500px;
-        max-height: 88vh;
+        max-height: 88%;
         display: flex;
         flex-direction: column;
         transform: translateY(24px);
@@ -637,7 +637,7 @@
           0 2px 8px rgba(0, 0, 0, 0.15),
           inset 0 0 0 1px rgba(0, 0, 0, 0.12);
         touch-action: none;
-        cursor: pointer;
+        cursor: default;
         flex-shrink: 0;
       }
 
@@ -667,7 +667,7 @@
           0 2px 8px rgba(0, 0, 0, 0.15),
           inset 0 0 0 1px rgba(0, 0, 0, 0.12);
         touch-action: none;
-        cursor: pointer;
+        cursor: default;
         flex-shrink: 0;
       }
 
@@ -741,7 +741,7 @@
         font-size: 14px;
         font-weight: 700;
         touch-action: manipulation;
-        font-family: Georgia;
+        font-family: Georgia, serif;
         transition:
           border-color 0.12s,
           box-shadow 0.12s;
@@ -1013,6 +1013,7 @@
       .stat-value-row {
         display: flex;
         align-items: center;
+        min-height: 22px;
         gap: 6px;
       }
 
@@ -1433,7 +1434,7 @@
         font-weight: 600;
         padding: 8px 10px;
         margin-bottom: 10px;
-        font-family: Georgia;
+        font-family: Georgia, serif;
         box-sizing: border-box;
       }
 
@@ -1492,7 +1493,7 @@
         justify-content: center;
         touch-action: manipulation;
         padding: 0;
-        line-height: 1;
+        line-height: 100%;
       }
 
       .cr-counter-btn:active {
@@ -1529,7 +1530,7 @@
         font-size: 15px;
         font-weight: 700;
         touch-action: manipulation;
-        font-family: Georgia;
+        font-family: Georgia, serif;
       }
 
       #cr-add-btn:active {
@@ -1670,11 +1671,128 @@
         font-weight: 700;
         padding: 4px 10px;
         touch-action: manipulation;
-        font-family: Georgia;
+        font-family: Georgia, serif;
       }
 
       #hist-clear-btn:active {
         background-color: #e0d5c0;
+      }
+      button,
+      a,
+      input[type="checkbox"],
+      .cr-roll-item,
+      #hue-slider,
+      #sv-box {
+        cursor: default;
+      }
+
+      /* ── Idioma e información (Markdown) ─────────────────── */
+      .lang-btn.active {
+        border: 3px solid #5c3d1e;
+        background-color: #efe7d8;
+      }
+
+      #info-modal .modal-box {
+        height: 88%;
+      }
+
+      #info-content {
+        padding: 8px 6px 26px;
+        font-size: 14px;
+        line-height: 150%;
+        color: #3a3a3a;
+        overflow-wrap: break-word;
+      }
+
+      #info-content h1 {
+        font-size: 22px;
+        color: #5c3d1e;
+        margin-bottom: 4px;
+      }
+
+      #info-content h2 {
+        font-size: 15px;
+        color: #5c3d1e;
+        margin: 22px 0 8px;
+        padding-bottom: 5px;
+        border-bottom: 1px solid #e6ddcf;
+      }
+
+      #info-content h3 {
+        font-size: 13px;
+        color: #7a6e62;
+        margin: 14px 0 6px;
+      }
+
+      #info-content p {
+        margin-bottom: 8px;
+      }
+
+      #info-content ul {
+        padding-left: 18px;
+        margin-bottom: 8px;
+      }
+
+      #info-content li {
+        margin-bottom: 5px;
+      }
+
+      #info-content blockquote {
+        background-color: #fff8ee;
+        border-left: 3px solid #ca6500;
+        border-radius: 0 8px 8px 0;
+        padding: 9px 12px;
+        margin: 10px 0;
+        font-size: 13px;
+        color: #5c3d1e;
+      }
+
+      #info-content blockquote p {
+        margin: 0;
+      }
+
+      #info-content table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 6px 0 10px;
+        font-size: 13px;
+      }
+
+      #info-content th,
+      #info-content td {
+        padding: 6px 8px;
+        border-bottom: 1px solid #efe7d8;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      #info-content th,
+      #info-content td:first-child {
+        color: #5c3d1e;
+        font-weight: 700;
+      }
+
+      #info-content td:first-child {
+        width: 30%;
+      }
+
+      #info-content code {
+        font-family: monospace;
+        font-size: 12px;
+        background-color: #efe7d8;
+        border-radius: 6px;
+        padding: 1px 6px;
+      }
+
+      #info-content hr {
+        border: none;
+        border-top: 1px solid #e6ddcf;
+        margin: 16px 0;
+      }
+
+      #info-content a {
+        color: #5c3d1e;
+        text-decoration: none;
       }
     </style>
 
@@ -1717,7 +1835,7 @@
           </svg>
         </div>
         <div id="empty-message">
-          WELCOME!<br /><br />Select your dice and tap "Roll".
+          <span data-i18n="welcome.title">WELCOME!</span><br /><br /><span data-i18n="welcome.text">Select your dice and tap "Roll".</span>
         </div>
         <div id="result-panel">
           <div id="result-total"></div>
@@ -1727,12 +1845,12 @@
 
         <!-- Roll Type Picker -->
         <div id="roll-type-picker">
-          <div id="roll-type-title">🎲 Roll Type</div>
+          <div id="roll-type-title" data-i18n="rtp.title">🎲 Roll Type</div>
           <div id="roll-type-label-text"></div>
           <div id="roll-type-buttons">
-            <button class="rtp-btn" id="rtp-normal">Normal</button>
-            <button class="rtp-btn" id="rtp-advantage">Advan.</button>
-            <button class="rtp-btn" id="rtp-disadvantage">Disadv.</button>
+            <button class="rtp-btn" id="rtp-normal" data-i18n="rtp.normal">Normal</button>
+            <button class="rtp-btn" id="rtp-advantage" data-i18n="rtp.advantage">Advan.</button>
+            <button class="rtp-btn" id="rtp-disadvantage" data-i18n="rtp.disadvantage">Disadv.</button>
           </div>
         </div>
       </div>
@@ -1792,22 +1910,20 @@
 
           <div id="extra-row">
             <div id="modifier-selector" class="die-selector">
-              <div class="die-label">Mod.</div>
+              <div class="die-label" data-i18n="main.mod">Mod.</div>
               <div class="die-counter">
                 <button class="counter-btn minus" id="mod-minus">-</button>
                 <div class="die-count" id="mod-value">0</div>
                 <button class="counter-btn plus" id="mod-plus">+</button>
               </div>
             </div>
-            <button id="advantage-btn" class="extra-btn">Advantage</button>
-            <button id="disadvantage-btn" class="extra-btn">
-              Disadvantage
-            </button>
+            <button id="advantage-btn" class="extra-btn" data-i18n="main.advantage">Advantage</button>
+            <button id="disadvantage-btn" class="extra-btn" data-i18n="main.disadvantage">Disadvantage</button>
           </div>
 
           <div id="action-buttons">
-            <button id="clear-btn" class="action-btn">Clear</button>
-            <button id="roll-btn" class="action-btn">Roll</button>
+            <button id="clear-btn" class="action-btn" data-i18n="main.clear">Clear</button>
+            <button id="roll-btn" class="action-btn" data-i18n="main.roll">Roll</button>
             <button id="d100-btn" class="action-btn">d100</button>
           </div>
         </div>
@@ -1815,12 +1931,12 @@
 
         <!-- Floating config buttons -->
         <div id="float-buttons">
-          <button class="float-btn" id="color-btn" title="Dice Color">🎨</button>
-          <button class="float-btn" id="skills-btn" title="Character Sheet">👤</button>
-          <button class="float-btn" id="savedrolls-btn" title="Saved Rolls">🎲</button>
-          <button class="float-btn" id="history-btn" title="History">📋</button>
-          <button class="float-btn" id="physics-btn" title="Physics">⚙️</button>
-          <button class="float-btn" id="info-btn" title="Information">ℹ️</button>
+          <button class="float-btn" id="color-btn" title="Dice Color" data-i18n-title="title.color">🎨</button>
+          <button class="float-btn" id="skills-btn" title="Character Sheet" data-i18n-title="title.sheet">👤</button>
+          <button class="float-btn" id="savedrolls-btn" title="Saved Rolls" data-i18n-title="title.saved">🎲</button>
+          <button class="float-btn" id="history-btn" title="History" data-i18n-title="title.history">📋</button>
+          <button class="float-btn" id="physics-btn" title="Physics" data-i18n-title="title.physics">⚙️</button>
+          <button class="float-btn" id="info-btn" title="Information" data-i18n-title="title.info">ℹ️</button>
         </div>
       </div>
     </div>
@@ -1829,11 +1945,11 @@
     <div class="modal-overlay" id="color-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">🎨 Dice Color</span>
+          <span class="modal-title" data-i18n="modal.color">🎨 Dice Color</span>
           <button class="modal-close" data-modal="color-modal">✕</button>
         </div>
         <div class="modal-body">
-          <div id="color-section-label">Custom Color</div>
+          <div id="color-section-label" data-i18n="color.custom">Custom Color</div>
           <div id="color-picker-wrapper">
             <div id="hue-slider">
               <div id="hue-thumb"></div>
@@ -1854,37 +1970,37 @@
     <div class="modal-overlay" id="physics-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">⚙️ Physics</span>
+          <span class="modal-title" data-i18n="modal.physics">⚙️ Physics</span>
           <button class="modal-close" data-modal="physics-modal">✕</button>
         </div>
         <div class="modal-body">
           <div class="param-row-pair">
             <div class="param-card">
-              <span class="param-card-label">📏 Size</span>
+              <span class="param-card-label" data-i18n="phys.size">📏 Size</span>
               <button class="param-card-value" id="scale-value">Medium</button>
             </div>
             <div class="param-card">
-              <span class="param-card-label">🌑 Gravity</span>
+              <span class="param-card-label" data-i18n="phys.gravity">🌑 Gravity</span>
               <button class="param-card-value" id="gravity-value">Normal</button>
             </div>
           </div>
           <div class="param-row-pair">
             <div class="param-card">
-              <span class="param-card-label">🥌 Friction</span>
+              <span class="param-card-label" data-i18n="phys.friction">🥌 Friction</span>
               <button class="param-card-value" id="friction-value">On</button>
             </div>
             <div class="param-card">
-              <span class="param-card-label">🏀 Bounce</span>
+              <span class="param-card-label" data-i18n="phys.bounce">🏀 Bounce</span>
               <button class="param-card-value" id="restitution-value">Normal</button>
             </div>
           </div>
           <div class="param-row-pair">
             <div class="param-card">
-              <span class="param-card-label">💡 Light</span>
+              <span class="param-card-label" data-i18n="phys.light">💡 Light</span>
               <button class="param-card-value" id="light-value">Dim</button>
             </div>
             <div class="param-card" id="shadow-card">
-              <span class="param-card-label">🔲 Shadow</span>
+              <span class="param-card-label" data-i18n="phys.shadow">🔲 Shadow</span>
               <button class="param-card-value" id="shadow-value">On</button>
             </div>
           </div>
@@ -1896,19 +2012,19 @@
     <div class="modal-overlay" id="skills-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">👤 Character Sheet</span>
+          <span class="modal-title" data-i18n="modal.sheet">👤 Character Sheet</span>
           <div class="modal-header-actions">
             <button
               class="modal-icon-btn"
               id="char-export-btn"
-              title="Export data"
+              title="Export data" data-i18n-title="sheet.export"
             >
               💾
             </button>
             <button
               class="modal-icon-btn"
               id="char-import-btn"
-              title="Import data"
+              title="Import data" data-i18n-title="sheet.import"
             >
               📁
             </button>
@@ -1925,12 +2041,12 @@
           <!-- Sección 0a: Name -->
           <div class="skills-section">
             <div class="charsheet-field full">
-              <span class="charsheet-label">Name</span>
+              <span class="charsheet-label" data-i18n="sheet.name">Name</span>
               <input
                 type="text"
                 id="char-name-input"
                 class="charsheet-input"
-                placeholder="Character name"
+                placeholder="Character name" data-i18n-placeholder="sheet.namePlaceholder"
               />
             </div>
           </div>
@@ -1939,17 +2055,18 @@
           <div class="skills-section">
             <div class="charsheet-row">
               <div class="charsheet-field half">
-                <span class="charsheet-label">Level</span>
+                <span class="charsheet-label" data-i18n="sheet.level">Level</span>
                 <input
                   type="number"
                   id="char-level-input"
                   class="charsheet-input"
                   min="1"
+                  max="20"
                   value="1"
                 />
               </div>
               <div class="charsheet-field half">
-                <span class="charsheet-label">HP</span>
+                <span class="charsheet-label" data-i18n="sheet.hp">HP</span>
                 <div class="hp-combo">
                   <button class="hp-btn" id="hp-minus">-</button>
                   <div class="hp-display">
@@ -1973,7 +2090,7 @@
           <div class="skills-section">
             <div class="stats-grid">
               <div class="stat-card">
-                <div class="stat-label">AC</div>
+                <div class="stat-label" data-i18n="sheet.ac">AC</div>
                 <div class="stat-value-row">
                   <button class="ability-btn-small" id="ac-minus">-</button>
                   <div class="stat-value" id="ac-value">10</div>
@@ -1981,7 +2098,7 @@
                 </div>
               </div>
               <div class="stat-card">
-                <div class="stat-label">Initiative</div>
+                <div class="stat-label" data-i18n="sheet.initiative">Initiative</div>
                 <div class="stat-value-row">
                   <button class="ability-btn-small" id="init-minus">-</button>
                   <button class="stat-value clickable" id="init-value">
@@ -2001,7 +2118,7 @@
                 </div>
               </div>
               <div class="stat-card">
-                <div class="stat-label">Passive P.</div>
+                <div class="stat-label" data-i18n="sheet.passive">Passive P.</div>
                 <div class="stat-value-row">
                   <button class="ability-btn-small" id="pp-minus">-</button>
                   <div class="stat-value" id="pp-value">10</div>
@@ -2009,20 +2126,14 @@
                 </div>
               </div>
               <div class="stat-card">
-                <div class="stat-label">Prof. Bonus</div>
+                <div class="stat-label" data-i18n="sheet.profBonus">Prof. Bonus</div>
                 <div class="stat-value-row">
-                  <button class="ability-btn-small" id="prof-bonus-minus">
-                    -
-                  </button>
                   <div class="stat-value" id="prof-bonus-value">+2</div>
-                  <button class="ability-btn-small" id="prof-bonus-plus">
-                    +
-                  </button>
                 </div>
               </div>
               <div class="stat-card">
                 <div class="stat-label">
-                  Hit Dice
+                  <span data-i18n="sheet.hitDice">Hit Dice</span>
                   <button class="hitdice-type-btn" id="hitdice-type">d8</button>
                 </div>
                 <div class="stat-value-row">
@@ -2040,10 +2151,10 @@
 
           <!-- Sección 2: Habilidades -->
           <div class="skills-section">
-            <div class="skills-section-title">Abilities</div>
+            <div class="skills-section-title" data-i18n="sheet.abilities">Abilities</div>
             <div class="ability-grid">
               <div class="ability-card" data-ability="STR">
-                <div class="ability-label">STR</div>
+                <div class="ability-label" data-i18n="abil.STR">STR</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-STR">10</div>
                   <div class="ability-mod" id="ability-mod-STR">+0</div>
@@ -2064,7 +2175,7 @@
                 </div>
               </div>
               <div class="ability-card" data-ability="DEX">
-                <div class="ability-label">DEX</div>
+                <div class="ability-label" data-i18n="abil.DEX">DEX</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-DEX">10</div>
                   <div class="ability-mod" id="ability-mod-DEX">+0</div>
@@ -2085,7 +2196,7 @@
                 </div>
               </div>
               <div class="ability-card" data-ability="CON">
-                <div class="ability-label">CON</div>
+                <div class="ability-label" data-i18n="abil.CON">CON</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-CON">10</div>
                   <div class="ability-mod" id="ability-mod-CON">+0</div>
@@ -2106,7 +2217,7 @@
                 </div>
               </div>
               <div class="ability-card" data-ability="INT">
-                <div class="ability-label">INT</div>
+                <div class="ability-label" data-i18n="abil.INT">INT</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-INT">10</div>
                   <div class="ability-mod" id="ability-mod-INT">+0</div>
@@ -2127,7 +2238,7 @@
                 </div>
               </div>
               <div class="ability-card" data-ability="WIS">
-                <div class="ability-label">WIS</div>
+                <div class="ability-label" data-i18n="abil.WIS">WIS</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-WIS">10</div>
                   <div class="ability-mod" id="ability-mod-WIS">+0</div>
@@ -2148,7 +2259,7 @@
                 </div>
               </div>
               <div class="ability-card" data-ability="CHA">
-                <div class="ability-label">CHA</div>
+                <div class="ability-label" data-i18n="abil.CHA">CHA</div>
                 <div class="ability-values">
                   <div class="ability-score" id="ability-score-CHA">10</div>
                   <div class="ability-mod" id="ability-mod-CHA">+0</div>
@@ -2173,10 +2284,10 @@
 
           <!-- Sección 3: Tiradas de salvación -->
           <div class="skills-section">
-            <div class="skills-section-title">Saving Throws</div>
+            <div class="skills-section-title" data-i18n="sheet.saves">Saving Throws</div>
             <div class="save-grid">
               <div class="save-card">
-                <div class="save-label">STR</div>
+                <div class="save-label" data-i18n="abil.STR">STR</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-STR"
@@ -2188,11 +2299,11 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="STR"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
               <div class="save-card">
-                <div class="save-label">DEX</div>
+                <div class="save-label" data-i18n="abil.DEX">DEX</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-DEX"
@@ -2204,11 +2315,11 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="DEX"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
               <div class="save-card">
-                <div class="save-label">CON</div>
+                <div class="save-label" data-i18n="abil.CON">CON</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-CON"
@@ -2220,11 +2331,11 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="CON"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
               <div class="save-card">
-                <div class="save-label">INT</div>
+                <div class="save-label" data-i18n="abil.INT">INT</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-INT"
@@ -2236,11 +2347,11 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="INT"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
               <div class="save-card">
-                <div class="save-label">WIS</div>
+                <div class="save-label" data-i18n="abil.WIS">WIS</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-WIS"
@@ -2252,11 +2363,11 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="WIS"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
               <div class="save-card">
-                <div class="save-label">CHA</div>
+                <div class="save-label" data-i18n="abil.CHA">CHA</div>
                 <button
                   class="save-roll-btn"
                   id="save-mod-CHA"
@@ -2268,7 +2379,7 @@
                   type="checkbox"
                   class="save-prof-checkbox"
                   data-ability="CHA"
-                  title="Proficient"
+                  title="Proficient" data-i18n-title="sheet.proficient"
                 />
               </div>
             </div>
@@ -2276,60 +2387,60 @@
 
           <!-- Sección 4: Skills -->
           <div class="skills-section">
-            <div class="skills-section-title">Skills</div>
+            <div class="skills-section-title" data-i18n="sheet.skills">Skills</div>
             <div class="skills-columns">
               <div class="skills-column">
                 <div class="skill-group">
-                  <div class="skill-group-title">STR</div>
+                  <div class="skill-group-title" data-i18n="abil.STR">STR</div>
                   <div class="skill-row" data-skill="athletics">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-athletics">+0</span>
-                      <span class="skill-name">Athletics</span>
+                      <span class="skill-name" data-i18n="skill.athletics">Athletics</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                 </div>
 
                 <div class="skill-group">
-                  <div class="skill-group-title">DEX</div>
+                  <div class="skill-group-title" data-i18n="abil.DEX">DEX</div>
                   <div class="skill-row" data-skill="acrobatics">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-acrobatics"
                         >+0</span
                       >
-                      <span class="skill-name">Acrobatics</span>
+                      <span class="skill-name" data-i18n="skill.acrobatics">Acrobatics</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="sleight">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-sleight">+0</span>
-                      <span class="skill-name">Sleight of Hand</span>
+                      <span class="skill-name" data-i18n="skill.sleight">Sleight of Hand</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="stealth">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-stealth">+0</span>
-                      <span class="skill-name">Stealth</span>
+                      <span class="skill-name" data-i18n="skill.stealth">Stealth</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                 </div>
 
                 <div class="skill-group">
-                  <div class="skill-group-title">INT</div>
+                  <div class="skill-group-title" data-i18n="abil.INT">INT</div>
                   <div class="skill-row" data-skill="arcana">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-arcana">+0</span>
-                      <span class="skill-name">Arcana</span>
+                      <span class="skill-name" data-i18n="skill.arcana">Arcana</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="history">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-history">+0</span>
-                      <span class="skill-name">History</span>
+                      <span class="skill-name" data-i18n="skill.history">History</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2338,21 +2449,21 @@
                       <span class="skill-mod" id="skill-mod-investigation"
                         >+0</span
                       >
-                      <span class="skill-name">Investigation</span>
+                      <span class="skill-name" data-i18n="skill.investigation">Investigation</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="nature">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-nature">+0</span>
-                      <span class="skill-name">Nature</span>
+                      <span class="skill-name" data-i18n="skill.nature">Nature</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="religion">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-religion">+0</span>
-                      <span class="skill-name">Religion</span>
+                      <span class="skill-name" data-i18n="skill.religion">Religion</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2361,25 +2472,25 @@
 
               <div class="skills-column">
                 <div class="skill-group">
-                  <div class="skill-group-title">WIS</div>
+                  <div class="skill-group-title" data-i18n="abil.WIS">WIS</div>
                   <div class="skill-row" data-skill="animal">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-animal">+0</span>
-                      <span class="skill-name">Animal Handling</span>
+                      <span class="skill-name" data-i18n="skill.animal">Animal Handling</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="insight">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-insight">+0</span>
-                      <span class="skill-name">Insight</span>
+                      <span class="skill-name" data-i18n="skill.insight">Insight</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="medicine">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-medicine">+0</span>
-                      <span class="skill-name">Medicine</span>
+                      <span class="skill-name" data-i18n="skill.medicine">Medicine</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2388,25 +2499,25 @@
                       <span class="skill-mod" id="skill-mod-perception"
                         >+0</span
                       >
-                      <span class="skill-name">Perception</span>
+                      <span class="skill-name" data-i18n="skill.perception">Perception</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                   <div class="skill-row" data-skill="survival">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-survival">+0</span>
-                      <span class="skill-name">Survival</span>
+                      <span class="skill-name" data-i18n="skill.survival">Survival</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
                 </div>
 
                 <div class="skill-group">
-                  <div class="skill-group-title">CHA</div>
+                  <div class="skill-group-title" data-i18n="abil.CHA">CHA</div>
                   <div class="skill-row" data-skill="deception">
                     <button class="skill-btn">
                       <span class="skill-mod" id="skill-mod-deception">+0</span>
-                      <span class="skill-name">Deception</span>
+                      <span class="skill-name" data-i18n="skill.deception">Deception</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2415,7 +2526,7 @@
                       <span class="skill-mod" id="skill-mod-intimidation"
                         >+0</span
                       >
-                      <span class="skill-name">Intimidation</span>
+                      <span class="skill-name" data-i18n="skill.intimidation">Intimidation</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2424,7 +2535,7 @@
                       <span class="skill-mod" id="skill-mod-performance"
                         >+0</span
                       >
-                      <span class="skill-name">Performance</span>
+                      <span class="skill-name" data-i18n="skill.performance">Performance</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2433,7 +2544,7 @@
                       <span class="skill-mod" id="skill-mod-persuasion"
                         >+0</span
                       >
-                      <span class="skill-name">Persuasion</span>
+                      <span class="skill-name" data-i18n="skill.persuasion">Persuasion</span>
                     </button>
                     <button class="skill-toggle">•</button>
                   </div>
@@ -2444,12 +2555,10 @@
 
           <!-- Sección 5: Spell Slots -->
           <div class="skills-section">
-            <div class="skills-section-title" id="spell-slots-title">
-              Spell Slots
-            </div>
+            <div class="skills-section-title" id="spell-slots-title" data-i18n="spell.title">Spell Slots</div>
             <div class="spell-slots-grid">
               <div class="ability-card spell-slot-card" data-level="1">
-                <div class="ability-label">1st</div>
+                <div class="ability-label" data-i18n="spell.lv1">1st</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-1">0</div>
                 </div>
@@ -2469,7 +2578,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="2">
-                <div class="ability-label">2nd</div>
+                <div class="ability-label" data-i18n="spell.lv2">2nd</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-2">0</div>
                 </div>
@@ -2489,7 +2598,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="3">
-                <div class="ability-label">3rd</div>
+                <div class="ability-label" data-i18n="spell.lv3">3rd</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-3">0</div>
                 </div>
@@ -2509,7 +2618,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="4">
-                <div class="ability-label">4th</div>
+                <div class="ability-label" data-i18n="spell.lv4">4th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-4">0</div>
                 </div>
@@ -2529,7 +2638,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="5">
-                <div class="ability-label">5th</div>
+                <div class="ability-label" data-i18n="spell.lv5">5th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-5">0</div>
                 </div>
@@ -2549,7 +2658,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="6">
-                <div class="ability-label">6th</div>
+                <div class="ability-label" data-i18n="spell.lv6">6th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-6">0</div>
                 </div>
@@ -2569,7 +2678,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="7">
-                <div class="ability-label">7th</div>
+                <div class="ability-label" data-i18n="spell.lv7">7th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-7">0</div>
                 </div>
@@ -2589,7 +2698,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="8">
-                <div class="ability-label">8th</div>
+                <div class="ability-label" data-i18n="spell.lv8">8th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-8">0</div>
                 </div>
@@ -2609,7 +2718,7 @@
                 </div>
               </div>
               <div class="ability-card spell-slot-card" data-level="9">
-                <div class="ability-label">9th</div>
+                <div class="ability-label" data-i18n="spell.lv9">9th</div>
                 <div class="ability-values">
                   <div class="ability-score" id="spell-slot-value-9">0</div>
                 </div>
@@ -2630,15 +2739,10 @@
               </div>
             </div>
             <div class="spell-slots-actions">
-              <button class="spell-slots-action-btn" id="spell-slots-set-btn">
-                Set
-              </button>
+              <button class="spell-slots-action-btn" id="spell-slots-set-btn" data-i18n="spell.set">Set</button>
               <button
                 class="spell-slots-action-btn"
-                id="spell-slots-reset-btn"
-              >
-                Reset
-              </button>
+                id="spell-slots-reset-btn" data-i18n="spell.reset">Reset</button>
             </div>
           </div>
         </div>
@@ -2649,7 +2753,7 @@
     <div class="modal-overlay" id="customrolls-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">🎲 Custom Rolls</span>
+          <span class="modal-title" data-i18n="modal.custom">🎲 Custom Rolls</span>
           <button class="modal-close" data-modal="customrolls-modal">✕</button>
         </div>
         <div class="modal-body">
@@ -2657,7 +2761,7 @@
             <input
               type="text"
               id="cr-name-input"
-              placeholder="Roll name…"
+              placeholder="Roll name…" data-i18n-placeholder="cr.namePlaceholder"
               maxlength="40"
             />
             <div id="cr-dice-grid">
@@ -2711,12 +2815,12 @@
               </div>
             </div>
             <div id="cr-mod-row">
-              <span id="cr-mod-label">Modifier</span>
+              <span id="cr-mod-label" data-i18n="cr.modifier">Modifier</span>
               <button class="cr-counter-btn" id="cr-mod-minus">-</button>
               <div class="cr-die-count" id="cr-mod-value">0</div>
               <button class="cr-counter-btn" id="cr-mod-plus">+</button>
             </div>
-            <button id="cr-add-btn">+ Add Roll</button>
+            <button id="cr-add-btn" data-i18n="cr.add">+ Add Roll</button>
           </div>
 
           <div id="cr-list"></div>
@@ -2728,17 +2832,15 @@
     <div class="modal-overlay" id="info-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">ℹ️ Information</span>
-          <button class="modal-close" data-modal="info-modal">✕</button>
+          <span class="modal-title" data-i18n="modal.info">ℹ️ Information</span>
+          <div class="modal-header-actions">
+            <button class="float-btn lang-btn" data-lang="es" title="Español" aria-label="Español">🇪🇸</button>
+            <button class="float-btn lang-btn" data-lang="en" title="English" aria-label="English">🇺🇸</button>
+            <button class="modal-close" data-modal="info-modal">✕</button>
+          </div>
         </div>
-        <div class="modal-body" style="padding: 0; overflow: hidden">
-          <iframe
-            id="info-iframe"
-            src=""
-            data-src="info.html"
-            style="width: 100%; min-height: 68vh; border: none; display: block"
-            loading="lazy"
-          ></iframe>
+        <div class="modal-body">
+          <div id="info-content"></div>
         </div>
       </div>
     </div>
@@ -2747,9 +2849,9 @@
     <div class="modal-overlay" id="history-modal">
       <div class="modal-box">
         <div class="modal-header">
-          <span class="modal-title">📋 Roll History</span>
+          <span class="modal-title" data-i18n="modal.history">📋 Roll History</span>
           <div class="modal-header-actions">
-            <button id="hist-clear-btn">Clear</button>
+            <button id="hist-clear-btn" data-i18n="hist.clear">Clear</button>
             <button class="modal-close" data-modal="history-modal">✕</button>
           </div>
         </div>
@@ -2762,11 +2864,11 @@
     <!-- ── HP mini modal (floating) ────────────────────────────── -->
     <div id="hp-mini-backdrop"></div>
     <div id="hp-mini-modal">
-      <div id="hp-mini-title">Adjust HP</div>
+      <div id="hp-mini-title" data-i18n="hp.adjust">Adjust HP</div>
       <input type="number" id="hp-mini-input" min="0" />
       <div id="hp-mini-buttons">
-        <button class="hp-mini-btn" id="hp-mini-minus">Damage</button>
-        <button class="hp-mini-btn" id="hp-mini-plus">Heal</button>
+        <button class="hp-mini-btn" id="hp-mini-minus" data-i18n="hp.damage">Damage</button>
+        <button class="hp-mini-btn" id="hp-mini-plus" data-i18n="hp.heal">Heal</button>
       </div>
     </div>
 
@@ -2781,6 +2883,60 @@
       const rollBtn = document.getElementById("roll-btn");
       const clearBtn = document.getElementById("clear-btn");
       const d100Btn = document.getElementById("d100-btn");
+
+      // ── Idiomas ─────────────────────────────────────────────────────────────
+      const LANG_KEY = "dnd-dice-roller-lang";
+      const SUPPORTED_LANGS = ["en", "es"];
+
+      // La elección guardada manda; si no hay, se usa el idioma del navegador.
+      function detectLang() {
+        try {
+          const saved = localStorage.getItem(LANG_KEY);
+          if (SUPPORTED_LANGS.includes(saved)) return saved;
+        } catch (_) {}
+        const browser = (navigator.languages?.[0] || navigator.language || "en")
+          .slice(0, 2)
+          .toLowerCase();
+        return SUPPORTED_LANGS.includes(browser) ? browser : "en";
+      }
+
+      let lang = detectLang();
+      let strings = {};
+      try {
+        const res = await fetch("assets/langs.json");
+        if (res.ok) strings = await res.json();
+      } catch (err) {
+        console.warn("No se pudo cargar langs.json:", err);
+      }
+
+      function t(key) {
+        return strings[key]?.[lang] ?? strings[key]?.en ?? key;
+      }
+
+      function translateStatic() {
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          if (strings[el.dataset.i18n]) el.textContent = t(el.dataset.i18n);
+        });
+        document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+          if (strings[el.dataset.i18nTitle]) el.title = t(el.dataset.i18nTitle);
+        });
+        document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+          if (strings[el.dataset.i18nPlaceholder])
+            el.placeholder = t(el.dataset.i18nPlaceholder);
+        });
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.lang === lang);
+        });
+      }
+
+      function escapeHtml(text) {
+        return String(text).replace(
+          /[&<>"']/g,
+          (c) =>
+            ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c],
+        );
+      }
 
       // ── Persistence (localStorage) ──────────────────────────────────────────
       const STORAGE_KEY = "dnd-dice-roller-state-v1";
@@ -2825,7 +2981,6 @@
           skillProficiency,
           spellSlotsDefault,
           spellSlotsCurrent,
-          profBonus,
           customRolls,
           rollHistory,
           counts,
@@ -2858,32 +3013,32 @@
 
       // ── Step definitions ──────────────────────────────────────────────────────
       const SCALE_STEPS = [
-        { label: "Small", value: 6 },
-        { label: "Medium", value: 10 },
-        { label: "Large", value: 15 },
+        { key: "opt.small", value: 6 },
+        { key: "opt.medium", value: 10 },
+        { key: "opt.large", value: 15 },
       ];
       const GRAVITY_STEPS = [
-        { label: "Zero", value: 0 },
-        { label: "Soft", value: 1 },
-        { label: "Normal", value: 10 },
+        { key: "opt.zero", value: 0 },
+        { key: "opt.soft", value: 1 },
+        { key: "opt.normal", value: 10 },
       ];
       const FRICTION_STEPS = [
-        { label: "Off", value: 0 },
-        { label: "On", value: 1 },
+        { key: "opt.off", value: 0 },
+        { key: "opt.on", value: 1 },
       ];
       const RESTITUTION_STEPS = [
-        { label: "Off", value: 0 },
-        { label: "Normal", value: 0.8 },
-        { label: "High", value: 1 },
+        { key: "opt.off", value: 0 },
+        { key: "opt.normal", value: 0.8 },
+        { key: "opt.high", value: 1 },
       ];
       const LIGHT_STEPS = [
-        { label: "Dim", value: 1.5 },
-        { label: "Bright", value: 5 },
-        { label: "Intense", value: 10 },
+        { key: "opt.dim", value: 1.5 },
+        { key: "opt.bright", value: 5 },
+        { key: "opt.intense", value: 10 },
       ];
       const SHADOW_STEPS = [
-        { label: "Off", value: false },
-        { label: "On", value: true },
+        { key: "opt.off", value: false },
+        { key: "opt.on", value: true },
       ];
 
       function findStepIndex(steps, value) {
@@ -3000,9 +3155,7 @@
           openModal("customrolls-modal");
         });
       document.getElementById("info-btn").addEventListener("click", () => {
-        const iframe = document.getElementById("info-iframe");
-        if (!iframe.getAttribute("src"))
-          iframe.setAttribute("src", iframe.dataset.src);
+        renderInfo();
         openModal("info-modal");
       });
 
@@ -3190,15 +3343,21 @@
       settingsChanged = false;
 
       // ── Physics param cards (cycle through steps on tap) ────────────────────────
+      const paramRenderers = [];
+
       function setupParamCard(cardId, valueLabelId, steps, getter, setter) {
         const valueLabel = document.getElementById(valueLabelId);
 
         let idx = findStepIndex(steps, getter());
-        valueLabel.textContent = steps[idx].label;
+        const render = () => {
+          valueLabel.textContent = t(steps[idx].key);
+        };
+        render();
+        paramRenderers.push(render);
 
         valueLabel.addEventListener("click", () => {
           idx = (idx + 1) % steps.length;
-          valueLabel.textContent = steps[idx].label;
+          render();
           setter(steps[idx].value);
           settingsChanged = true;
           saveState();
@@ -3325,19 +3484,16 @@
         savedState.saveProficient || {},
       );
 
-      const PROF_BONUS_VALUES = [2, 3, 4, 5, 6];
-      let profBonus =
-        savedState.profBonus != null &&
-        PROF_BONUS_VALUES.includes(savedState.profBonus)
-          ? savedState.profBonus
-          : 2;
+      const MAX_LEVEL = 20;
+      const clampLevel = (level) =>
+        Math.min(MAX_LEVEL, Math.max(1, Math.floor(level) || 1));
+      // 1-4: +2, 5-8: +3, 9-12: +4, 13-16: +5, 17-20: +6
+      const profBonusFor = (level) => 2 + Math.floor((level - 1) / 4);
 
       // ── CharacterSheet: core stats ─────────────────────────────────────────
       let charName = savedState.charName || "";
-      let charLevel =
-        savedState.charLevel != null && savedState.charLevel >= 1
-          ? savedState.charLevel
-          : 1;
+      let charLevel = clampLevel(savedState.charLevel);
+      let profBonus = profBonusFor(charLevel);
       let hp = savedState.hp != null ? savedState.hp : 0;
       let hpMax = savedState.hpMax != null ? savedState.hpMax : 0;
       let ac = savedState.ac != null ? savedState.ac : 10;
@@ -3368,24 +3524,24 @@
           : charLevel;
 
       const SKILLS = [
-        { id: "athletics", name: "Athletics check", ability: "STR" },
-        { id: "acrobatics", name: "Acrobatics check", ability: "DEX" },
-        { id: "sleight", name: "Sleight of Hand check", ability: "DEX" },
-        { id: "stealth", name: "Stealth check", ability: "DEX" },
-        { id: "arcana", name: "Arcana check", ability: "INT" },
-        { id: "history", name: "History check", ability: "INT" },
-        { id: "investigation", name: "Investigation check", ability: "INT" },
-        { id: "nature", name: "Nature check", ability: "INT" },
-        { id: "religion", name: "Religion check", ability: "INT" },
-        { id: "animal", name: "Animal Handling check", ability: "WIS" },
-        { id: "insight", name: "Insight check", ability: "WIS" },
-        { id: "medicine", name: "Medicine check", ability: "WIS" },
-        { id: "perception", name: "Perception check", ability: "WIS" },
-        { id: "survival", name: "Survival check", ability: "WIS" },
-        { id: "deception", name: "Deception check", ability: "CHA" },
-        { id: "intimidation", name: "Intimidation check", ability: "CHA" },
-        { id: "performance", name: "Performance check", ability: "CHA" },
-        { id: "persuasion", name: "Persuasion check", ability: "CHA" },
+        { id: "athletics", ability: "STR" },
+        { id: "acrobatics", ability: "DEX" },
+        { id: "sleight", ability: "DEX" },
+        { id: "stealth", ability: "DEX" },
+        { id: "arcana", ability: "INT" },
+        { id: "history", ability: "INT" },
+        { id: "investigation", ability: "INT" },
+        { id: "nature", ability: "INT" },
+        { id: "religion", ability: "INT" },
+        { id: "animal", ability: "WIS" },
+        { id: "insight", ability: "WIS" },
+        { id: "medicine", ability: "WIS" },
+        { id: "perception", ability: "WIS" },
+        { id: "survival", ability: "WIS" },
+        { id: "deception", ability: "CHA" },
+        { id: "intimidation", ability: "CHA" },
+        { id: "performance", ability: "CHA" },
+        { id: "persuasion", ability: "CHA" },
       ];
 
       const skillProficiency = {}; // id -> null | "P" | "E"
@@ -3396,17 +3552,6 @@
 
       // ── Spell Slots ──────────────────────────────────────────────────────
       const SPELL_LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-      const SPELL_LEVEL_LABELS = {
-        1: "1st",
-        2: "2nd",
-        3: "3rd",
-        4: "4th",
-        5: "5th",
-        6: "6th",
-        7: "7th",
-        8: "8th",
-        9: "9th",
-      };
       const SPELL_SLOT_MAX = {
         1: 4,
         2: 3,
@@ -3495,7 +3640,12 @@
         );
         const btn = row.querySelector(".skill-toggle");
         const state = skillProficiency[skillId]; // null | "P" | "E"
-        btn.textContent = state || "•";
+        btn.textContent =
+          state === "P"
+            ? t("prof.proficientMark")
+            : state === "E"
+              ? t("prof.expertiseMark")
+              : "•";
         btn.classList.remove("state-p", "state-e");
         if (state === "P") btn.classList.add("state-p");
         if (state === "E") btn.classList.add("state-e");
@@ -3532,7 +3682,9 @@
       }
 
       function renderSpeed() {
-        document.getElementById("speed-label").textContent = activeSpeedLabel;
+        document.getElementById("speed-label").textContent = t(
+          `speed.${activeSpeedLabel}`,
+        );
         document.getElementById("speed-value").textContent =
           speedValues[activeSpeedLabel];
       }
@@ -3557,9 +3709,16 @@
       document
         .getElementById("char-level-input")
         .addEventListener("input", (e) => {
-          let v = parseInt(e.target.value, 10);
-          if (isNaN(v) || v < 1) v = 1;
-          charLevel = v;
+          charLevel = clampLevel(parseInt(e.target.value, 10));
+          if (parseInt(e.target.value, 10) > MAX_LEVEL)
+            e.target.value = MAX_LEVEL;
+          updateProfBonus();
+          saveState();
+        });
+      // Los dados de golpe se ajustan al terminar de escribir el nivel
+      document
+        .getElementById("char-level-input")
+        .addEventListener("change", () => {
           clampHitDice();
           renderHitDice();
           saveState();
@@ -3658,7 +3817,7 @@
       });
       document.getElementById("init-value").addEventListener("click", () => {
         closeModal("skills-modal");
-        rollWithLabel("Initiative", initiative);
+        rollWithLabel(t("sheet.initiative"), initiative);
       });
 
       // Speed (cycles Speed / Fly / Climb / Swim / Burrow)
@@ -3744,42 +3903,20 @@
       renderPassivePerception();
       renderHitDice();
 
-      // Prof. Bonus control
+      // Bono de competencia (calculado según el nivel)
       function renderProfBonus() {
         document.getElementById("prof-bonus-value").textContent =
           `+${profBonus}`;
       }
 
-      function refreshAllBonuses() {
+      function updateProfBonus() {
+        profBonus = profBonusFor(charLevel);
+        renderProfBonus();
         ABILITIES.forEach((a) => renderSave(a));
         SKILLS.forEach((s) => renderSkill(s.id));
       }
 
       renderProfBonus();
-
-      document
-        .getElementById("prof-bonus-minus")
-        .addEventListener("click", () => {
-          const idx = PROF_BONUS_VALUES.indexOf(profBonus);
-          if (idx > 0) {
-            profBonus = PROF_BONUS_VALUES[idx - 1];
-            renderProfBonus();
-            refreshAllBonuses();
-            saveState();
-          }
-        });
-
-      document
-        .getElementById("prof-bonus-plus")
-        .addEventListener("click", () => {
-          const idx = PROF_BONUS_VALUES.indexOf(profBonus);
-          if (idx < PROF_BONUS_VALUES.length - 1) {
-            profBonus = PROF_BONUS_VALUES[idx + 1];
-            renderProfBonus();
-            refreshAllBonuses();
-            saveState();
-          }
-        });
 
       // Ability +/- buttons
       document.querySelectorAll(".ability-minus").forEach((btn) => {
@@ -3840,6 +3977,18 @@
       const spellSlotsTitleEl = document.getElementById("spell-slots-title");
       const spellSlotsSetBtn = document.getElementById("spell-slots-set-btn");
 
+      // Cambia la clave data-i18n según el modo, para que sobreviva al cambio de idioma
+      function setSpellLabels() {
+        spellSlotsTitleEl.dataset.i18n = spellSlotsEditing
+          ? "spell.editing"
+          : "spell.title";
+        spellSlotsSetBtn.dataset.i18n = spellSlotsEditing
+          ? "spell.save"
+          : "spell.set";
+        spellSlotsTitleEl.textContent = t(spellSlotsTitleEl.dataset.i18n);
+        spellSlotsSetBtn.textContent = t(spellSlotsSetBtn.dataset.i18n);
+      }
+
       spellSlotsSetBtn.addEventListener("click", () => {
         if (!spellSlotsEditing) {
           // Enter edit mode: start a fresh draft at 0
@@ -3847,19 +3996,17 @@
           SPELL_LEVELS.forEach((lvl) => {
             spellSlotsDraft[lvl] = 0;
           });
-          spellSlotsTitleEl.textContent = "Set your default spell slots";
+          setSpellLabels();
           spellSlotsTitleEl.classList.add("spell-slots-editing");
-          spellSlotsSetBtn.textContent = "Save";
-        } else {
+                  } else {
           // Commit the draft as the new default and refill current slots
           spellSlotsEditing = false;
           SPELL_LEVELS.forEach((lvl) => {
             spellSlotsDefault[lvl] = spellSlotsDraft[lvl];
             spellSlotsCurrent[lvl] = spellSlotsDraft[lvl];
           });
-          spellSlotsTitleEl.textContent = "Spell Slots";
+          setSpellLabels();
           spellSlotsTitleEl.classList.remove("spell-slots-editing");
-          spellSlotsSetBtn.textContent = "Set";
         }
         renderAllSpellSlots();
         saveState();
@@ -3893,7 +4040,10 @@
           const mod =
             getAbilityMod(ability) + (saveProficient[ability] ? profBonus : 0);
           closeModal("skills-modal");
-          rollWithLabel(`Saving Throw (${ability})`, mod);
+          rollWithLabel(
+            t("roll.save").replace("{ability}", t(`abil.${ability}`)),
+            mod,
+          );
         });
       });
 
@@ -3924,7 +4074,10 @@
                 : 0;
           const mod = getAbilityMod(skill.ability) + bonus;
           closeModal("skills-modal");
-          rollWithLabel(`${skill.name}`, mod);
+          rollWithLabel(
+            t("roll.check").replace("{skill}", t(`skill.${skillId}`)),
+            mod,
+          );
         });
       });
 
@@ -3970,47 +4123,17 @@
       }
 
       // ── Results ───────────────────────────────────────────────────────────────
-      let natMessages = null;
-
-      async function loadNatMessages() {
-        try {
-          const res = await fetch("assets/nat-text.json");
-          if (res.ok) natMessages = await res.json();
-        } catch (e) {
-          natMessages = null;
-        }
-      }
-      loadNatMessages();
-
-      function pickNatMessage(category, fallback) {
-        const list = natMessages?.[category];
-        if (list && list.length > 0) {
-          return list[Math.floor(Math.random() * list.length)];
-        }
-        return fallback;
-      }
-
       let natToastTimer = null;
 
       function updateNatToast(value) {
         clearTimeout(natToastTimer);
         natToast.classList.remove("show", "nat-fail", "nat-success");
-        if (value === 1) {
-          natToast.innerHTML = pickNatMessage("nat1", "Nat. 1").replace(
-            /\n/g,
-            "<br>",
-          );
-          natToast.classList.add("show", "nat-fail");
-        } else if (value === 20) {
-          natToast.innerHTML = pickNatMessage("nat20", "Nat. 20").replace(
-            /\n/g,
-            "<br>",
-          );
-          natToast.classList.add("show", "nat-success");
-        } else {
+        if (value !== 1 && value !== 20) {
           natToast.textContent = "";
           return;
         }
+        natToast.textContent = t(`nat.${value}`);
+        natToast.classList.add("show", value === 1 ? "nat-fail" : "nat-success");
         natToastTimer = setTimeout(() => {
           natToast.classList.remove("show");
         }, 5000);
@@ -4037,7 +4160,7 @@
             mode === "advantage" ? Math.max(...values) : Math.min(...values);
           total = chosen + modifier;
           natValue = chosen;
-          const label = mode === "advantage" ? "Advantage" : "Disadvantage";
+          const label = t(`result.${mode}`);
           let line = `${label}: ${values.join("/")} – ${chosen}`;
           if (modifier !== 0) {
             const sign = modifier > 0 ? "+" : "";
@@ -4062,7 +4185,9 @@
               : Math.min(...values);
           total = chosen + modifier;
           natValue = chosen;
-          const tag = mode === "labeled-advantage" ? "Adv" : "Dis";
+          const tag = t(
+            mode === "labeled-advantage" ? "result.advShort" : "result.disShort",
+          );
           const sign = modifier >= 0 ? "+" : "";
           detailParts = [
             `${pendingLabel} [${tag}]: ${values.join("/")} – ${chosen} (${sign}${modifier})`,
@@ -4075,7 +4200,7 @@
           const tensVal = isHundred ? 0 : Math.floor(total / 10) * 10;
           const unitsVal = isHundred ? 0 : total % 10;
           const tensDisplay = String(tensVal).padStart(2, "0");
-          detailParts = [`Percentile: ${tensDisplay} + ${unitsVal}`];
+          detailParts = [`${t("result.percentile")}: ${tensDisplay} + ${unitsVal}`];
         } else if (mode === "hitdice") {
           const sidesKey = Object.keys(groups)[0];
           const rolled = groups[sidesKey][0];
@@ -4086,7 +4211,7 @@
           total = healed;
           const sign = modifier >= 0 ? "+" : "";
           detailParts = [
-            `Hit Dice (d${sidesKey}): ${rolled} (${sign}${modifier} CON) – HP ${hp}/${hpMax}`,
+            `${t("result.hitDice")} (d${sidesKey}): ${rolled} (${sign}${modifier} ${t("abil.CON")}) – ${t("sheet.hp")} ${hp}/${hpMax}`,
           ];
         } else {
           Object.keys(groups).forEach((sides) => {
@@ -4100,7 +4225,7 @@
             .map((sides) => `d${sides}: ${groups[sides].join("+")}`);
           if (modifier !== 0) {
             const sign = modifier > 0 ? "+" : "";
-            detailParts.push(`Mod: ${sign}${modifier}`);
+            detailParts.push(`${t("result.mod")}: ${sign}${modifier}`);
           }
           if (
             groups[20] &&
@@ -4111,11 +4236,12 @@
           }
         }
 
-        resultTotal.textContent = `Total: ${total}`;
+        const totalText = `${t("result.total")}: ${total}`;
+        resultTotal.textContent = totalText;
         resultDetail.textContent = detailParts.join("   |   ");
         resultPanel.classList.add("show");
         updateNatToast(natValue);
-        addToHistory(`Total: ${total}`, detailParts.join("   |   "));
+        addToHistory(totalText, detailParts.join("   |   "));
       }
 
       // ── Roll ──────────────────────────────────────────────────────────────────
@@ -4206,7 +4332,7 @@
         const list = document.getElementById("hist-list");
         list.innerHTML = "";
         if (rollHistory.length === 0) {
-          list.innerHTML = '<div id="hist-empty-msg">No rolls yet.</div>';
+          list.innerHTML = `<div id="hist-empty-msg">${escapeHtml(t("hist.empty"))}</div>`;
           return;
         }
         rollHistory.forEach((entry) => {
@@ -4214,10 +4340,10 @@
           item.className = "hist-item";
           item.innerHTML = `
           <div class="hist-item-top">
-            <span class="hist-total">${entry.total}</span>
-            <span class="hist-time">${entry.time}</span>
+            <span class="hist-total">${escapeHtml(entry.total)}</span>
+            <span class="hist-time">${escapeHtml(entry.time)}</span>
           </div>
-          <div class="hist-detail">${entry.detail}</div>
+          <div class="hist-detail">${escapeHtml(entry.detail)}</div>
         `;
           list.appendChild(item);
         });
@@ -4269,7 +4395,7 @@
         const list = document.getElementById("cr-list");
         list.innerHTML = "";
         if (customRolls.length === 0) {
-          list.innerHTML = '<div id="cr-empty-msg">No custom rolls yet.</div>';
+          list.innerHTML = `<div id="cr-empty-msg">${escapeHtml(t("cr.empty"))}</div>`;
           return;
         }
         customRolls.forEach((roll, idx) => {
@@ -4279,8 +4405,8 @@
           const desc = crDescribe(roll.counts, roll.modifier);
           item.innerHTML = `
           <div class="cr-info">
-            <div class="cr-roll-name">${roll.name}</div>
-            <div class="cr-roll-sub">${desc}</div>
+            <div class="cr-roll-name">${escapeHtml(roll.name)}</div>
+            <div class="cr-roll-sub">${escapeHtml(desc)}</div>
           </div>
           <button class="cr-delete-btn" data-idx="${idx}">✕</button>
         `;
@@ -4378,7 +4504,6 @@
           speedValues,
           activeSpeedLabel,
           passivePerception,
-          profBonus,
           hitDiceType,
           hitDiceCurrent,
           abilityScores,
@@ -4408,13 +4533,13 @@
 
       function applyImportedCharacterData(data) {
         if (!data || typeof data !== "object") {
-          alert("Invalid file: no valid data found.");
+          alert(t("error.noData"));
           return;
         }
 
         if (typeof data.charName === "string") charName = data.charName;
-        if (Number.isFinite(data.charLevel) && data.charLevel >= 1)
-          charLevel = data.charLevel;
+        if (Number.isFinite(data.charLevel))
+          charLevel = clampLevel(data.charLevel);
         if (Number.isFinite(data.hp)) hp = data.hp;
         if (Number.isFinite(data.hpMax)) hpMax = data.hpMax;
         if (Number.isFinite(data.ac)) ac = data.ac;
@@ -4429,8 +4554,6 @@
           activeSpeedLabel = data.activeSpeedLabel;
         if (Number.isFinite(data.passivePerception))
           passivePerception = data.passivePerception;
-        if (PROF_BONUS_VALUES.includes(data.profBonus))
-          profBonus = data.profBonus;
         if (HITDICE_TYPES.includes(data.hitDiceType))
           hitDiceType = data.hitDiceType;
         if (Number.isFinite(data.hitDiceCurrent))
@@ -4485,15 +4608,15 @@
         }
 
         clampHitDice();
+        profBonus = profBonusFor(charLevel);
 
         // Re-render everything affected
         ABILITIES.forEach(renderAbility);
         SKILLS.forEach((s) => updateSkillToggleUI(s.id));
         if (spellSlotsEditing) {
           spellSlotsEditing = false;
-          spellSlotsTitleEl.textContent = "Spell Slots";
+          setSpellLabels();
           spellSlotsTitleEl.classList.remove("spell-slots-editing");
-          spellSlotsSetBtn.textContent = "Set";
         }
         renderAllSpellSlots();
         renderCharName();
@@ -4534,12 +4657,114 @@
               const data = JSON.parse(reader.result);
               applyImportedCharacterData(data);
             } catch (err) {
-              alert("Could not import file: invalid format.");
+              alert(t("error.import"));
             }
             e.target.value = "";
           };
           reader.readAsText(file);
         });
+      // ── Información (Markdown) ──────────────────────────────────────────────
+      // Lector de Markdown mínimo: títulos, párrafos, listas, tablas, citas,
+      // separadores, negrita, cursiva, código, enlaces y saltos con "\" final.
+      function mdInline(text) {
+        const codes = [];
+        return escapeHtml(text)
+          .replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`)
+          .replace(
+            /\[([^\]]+)\]\(((?:https?:|mailto:)[^)\s]+)\)/g,
+            '<a href="$2" target="_blank" rel="noopener">$1</a>',
+          )
+          .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+          .replace(/\*(.+?)\*/g, "<em>$1</em>")
+          .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[i]}</code>`);
+      }
+
+      function mdToHtml(markdown) {
+        const blocks = markdown.replace(/\r/g, "").trim().split(/\n{2,}/);
+        return blocks
+          .map((block) => {
+            const lines = block.split("\n");
+            const heading = block.match(/^(#{1,3}) (.*)$/);
+            if (heading) {
+              const level = heading[1].length;
+              return `<h${level}>${mdInline(heading[2])}</h${level}>`;
+            }
+            if (block === "---") return "<hr>";
+            if (lines[0].startsWith("- ")) {
+              const items = lines.map((l) => `<li>${mdInline(l.slice(2))}</li>`);
+              return `<ul>${items.join("")}</ul>`;
+            }
+            if (lines[0].startsWith("> ")) {
+              const quote = lines.map((l) => l.replace(/^> ?/, "")).join(" ");
+              return `<blockquote><p>${mdInline(quote)}</p></blockquote>`;
+            }
+            if (lines[0].startsWith("|")) {
+              const rows = lines
+                .filter((l) => !/^\|[\s:|-]+\|$/.test(l))
+                .map((l, i) => {
+                  const tag = i === 0 ? "th" : "td";
+                  const cells = l
+                    .slice(1, -1)
+                    .split("|")
+                    .map((c) => `<${tag}>${mdInline(c.trim())}</${tag}>`);
+                  return `<tr>${cells.join("")}</tr>`;
+                });
+              return `<table>${rows.join("")}</table>`;
+            }
+            const text = lines
+              .map((l) =>
+                l.endsWith("\\")
+                  ? `${mdInline(l.slice(0, -1))}<br>`
+                  : `${mdInline(l)} `,
+              )
+              .join("");
+            return `<p>${text}</p>`;
+          })
+          .join("");
+      }
+
+      const infoContent = document.getElementById("info-content");
+      const infoCache = {};
+
+      async function renderInfo() {
+        const requested = lang;
+        if (!infoCache[requested]) {
+          infoContent.textContent = t("info.loading");
+          try {
+            const res = await fetch(`assets/info_${requested}.md`);
+            if (!res.ok) throw new Error(res.status);
+            infoCache[requested] = mdToHtml(await res.text());
+          } catch (err) {
+            if (requested === lang) infoContent.textContent = t("info.error");
+            return;
+          }
+        }
+        // Si el idioma cambió mientras se descargaba, se ignora esta respuesta
+        if (requested === lang) infoContent.innerHTML = infoCache[requested];
+      }
+
+      // ── Cambio de idioma ────────────────────────────────────────────────────
+      function applyLanguage() {
+        translateStatic();
+        paramRenderers.forEach((render) => render());
+        renderSpeed();
+        SKILLS.forEach((s) => updateSkillToggleUI(s.id));
+        renderCustomRolls();
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          lang = btn.dataset.lang;
+          try {
+            localStorage.setItem(LANG_KEY, lang);
+          } catch (_) {}
+          applyLanguage();
+          renderInfo();
+          infoContent.parentElement.scrollTop = 0;
+        });
+      });
+
+      applyLanguage();
     </script>
     <script>
       const precacheToast = document.getElementById("precache-toast");
