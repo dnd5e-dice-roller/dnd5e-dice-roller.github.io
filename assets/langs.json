@@ -5,7 +5,7 @@
   },
   "welcome.text": {
     "en": "Select your dice and tap \"Roll\".",
-    "es": "Elige tus dados y toca \"Tirar\"."
+    "es": "Elige tus dados y toca \"Lanzar\"."
   },
   "rtp.title": {
     "en": "🎲 Roll Type",
@@ -41,7 +41,7 @@
   },
   "main.roll": {
     "en": "Roll",
-    "es": "Tirar"
+    "es": "Lanzar"
   },
   "title.color": {
     "en": "Dice Color",
